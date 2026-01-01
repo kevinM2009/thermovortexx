@@ -132,7 +132,7 @@ class CustomFooter extends HTMLElement {
               <h3>Contact Info</h3>
               <ul>
                 <li><a href="#"><i data-feather="map-pin"></i> STEM high school for boys-6th of october</a></li>
-                <li><a href="mailto:kevinmaretinmicheal@gmail.com"></li>
+                <li><a href="mailto:kevinmartinmicheal@gmail.com"></li>
                 <li><a href=" +20 01129835557</a></li>
               </ul>
             </div>
@@ -154,3 +154,4 @@ class CustomFooter extends HTMLElement {
 
 
 customElements.define('custom-footer', CustomFooter);
+
