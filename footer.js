@@ -126,22 +126,14 @@ class CustomFooter extends HTMLElement {
               </ul>
             </div>
             
-            <div class="footer-column">
-              <h3>Resources</h3>
-              <ul>
-                <li><a href="#"><i data-feather="book"></i> Documentation</a></li>
-                <li><a href="#"><i data-feather="download"></i> Downloads</a></li>
-                <li><a href="#"><i data-feather="help-circle"></i> Support</a></li>
-                <li><a href="#"><i data-feather="file-text"></i> Research Papers</a></li>
-              </ul>
-            </div>
+            
             
             <div class="footer-column">
               <h3>Contact Info</h3>
               <ul>
-                <li><a href="#"><i data-feather="map-pin"></i> University Campus</a></li>
-                <li><a href="mailto:info@magneticmixmaster.com"><i data-feather="mail"></i> info@magneticmixmaster.com</a></li>
-                <li><a href="tel:+15551234567"><i data-feather="phone"></i> +1 (555) 123-4567</a></li>
+                <li><a href="#"><i data-feather="map-pin"></i> STEM high school for boys-6th of october</a></li>
+                <li><a href="mailto:kevinmaretinmicheal@gmail.com"></li>
+                <li><a href=" +20 01129835557</a></li>
               </ul>
             </div>
           </div>
@@ -159,5 +151,6 @@ class CustomFooter extends HTMLElement {
     }, 0);
   }
 }
+
 
 customElements.define('custom-footer', CustomFooter);
