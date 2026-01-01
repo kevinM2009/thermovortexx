@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Magnetic Mix Master</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <custom-navbar></custom-navbar>
+
+    <!-- Contact Header -->
+    <section class="py-20 px-4 bg-gradient-to-r from-green-900 to-sky-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Contact Us</h1>
+            <p class="text-xl text-gray-200">Have questions about our project? Get in touch with our team</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-16 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+           
+            
+            <!-- Contact Information -->
+            <div>
+                <h2 class="text-3xl font-bold mb-8">Contact Information</h2>
+                <div class="space-y-6 mb-12">
+                    <div class="flex items-start">
+                        <i data-feather="map-pin" class="text-green-500 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Our Location</h3>
+                            <p class="text-gray-300">STEM high school for boys-6th of october<br>Giza, Egypt</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="mail" class="text-green-500 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Email Us</h3>
+                            <p class="text-gray-300"><br>kevinmartinmiheal@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="phone" class="text-green-500 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Call Us</h3>
+                            <p class="text-gray-300">+20 01129835557
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="text-3xl font-bold mb-8">Frequently Asked Questions</h2>
+                <div class="space-y-4">
+                    <div class="bg-gray-800 p-5 rounded-lg">
+                        <h3 class="font-bold text-lg mb-2">How accurate is the temperature control?</h3>
+                        <p class="text-gray-300">Our prototype maintains temperature accuracy within ±0.8°C, with an average error of only 0.786% compared to commercial devices.</p>
+                    </div>
+                    <div class="bg-gray-800 p-5 rounded-lg">
+                        <h3 class="font-bold text-lg mb-2">What materials are used in construction?</h3>
+                        <p class="text-gray-300">We utilize recycled components including CPU fans, thermal bricks, and Pyrex glass, combined with new ceramic insulation and electronic components.</p>
+                    </div>
+                    <div class="bg-gray-800 p-5 rounded-lg">
+                        <h3 class="font-bold text-lg mb-2">Can I build my own version?</h3>
+                        <p class="text-gray-300">Yes! We provide detailed documentation and schematics. Check our GitHub repository for open-source plans and instructions.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="navbar.js"></script>
+    <script src="footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

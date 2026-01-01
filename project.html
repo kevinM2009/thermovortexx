@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details - Magnetic Mix Master</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <custom-navbar></custom-navbar>
+
+    <!-- Project Header -->
+    <section class="py-20 px-4 bg-gradient-to-r from-green-900 to-sky-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Project Details</h1>
+            <p class="text-xl text-gray-200">Innovative design and engineering of our magnetic stirrer and heater</p>
+        </div>
+    </section>
+
+    <!-- Methods Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8">Methods</h2>
+            
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-green-500">Installing the Heating Assembly</h3>
+                <ul class="list-disc pl-6 space-y-2 mb-6">
+                    <li>A 500-Watt old heat coil was adapted in a broken thermal brick with a diameter of 0.11m</li>
+                    <li>Supported with a ceramic base to prevent heat transfer to the prototype body</li>
+                    <li>The thermal brick with heat coil was covered completely with a 0.14m diameter transparent Pyrex bowl</li>
+                    <li>A 1m J-type thermocouple sensor connected to a display to monitor temperature</li>
+                </ul>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <img src="methods4.jpg" alt="3D Design" class="rounded-lg">
+                    <img src="methods3.jpg" alt="Heater Assembly" class="rounded-lg">
+                </div>
+            </div>
+            
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-green-500">Installing the Stirring Assembly</h3>
+                <ul class="list-disc pl-6 space-y-2 mb-6">
+                    <li>Stirring motor is a 12V/0.4mA CPU fan (0.09m x 0.09m) from a used computer</li>
+                    <li>Powered via an old mobile charger</li>
+                    <li>Drive magnet attached to metal axis (0.12m) centered in CPU fan core</li>
+                    <li>Stir magnet isolated with inert material for chemical protection</li>
+                </ul>
+               
+            </div>
+            
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-green-500">Connecting the Circuit</h3>
+                <ul class="list-disc pl-6 space-y-2 mb-6">
+                    <li>Main components (heater, temperature sensor, stirrer) connected in parallel to main supply</li>
+                    <li>Two two-terminal switches installed on main electric supply for circuit control</li>
+                    <li>Magnetic stirrer connected with AC single-terminal switch in series</li>
+                    <li>Temperature regulator knob connected in series with heating coil</li>
+                    <li>1-kilo-Ohm resistor connected to CPU fan transformer to slow RPM</li>
+                </ul>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Plan Section -->
+    <section class="py-16 px-4 bg-gray-800">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8">Test Plan</h2>
+            <div class="prose prose-lg prose-invert max-w-none">
+                <p class="mb-6">The hot plate magnetic stirrer prototype was compared to the existing hot plate magnetic stirrer in the laboratory, serving as a reference for measuring the error in our prototype.</p>
+                <p class="mb-6">Adding the same amount of water to the two beakers for the two devices. Also, measuring the same mass of salt to add it to the water to decrease the limitation and provide the same conditions to the two devices, and compare the performance of these symmetrically.</p>
+                <p>Running the two devices at the same time while stirring. Also, using the sensor to measure the temperature and putting the thermometer in the solution at the same time. Then, the two devices were stopped after a while to test the amount that was homogenized with the water, and measure the error in our prototype compared to the other device.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8">Results</h2>
+            
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-red-500">Negative Results</h3>
+                <ul class="list-disc pl-6 space-y-2 mb-6">
+                    <li>Stirring system was initially too quick, solved by connecting with resistor to decrease RPM</li>
+                    <li>Magnet burned due to lack of insulating system, resolved by installing thermal insulating wool</li>
+                </ul>
+                <img src="negative.png" alt="Burned Magnet" class="rounded-lg mx-auto">
+            </div>
+            
+            <div>
+                <h3 class="text-2xl font-bold mb-4 text-green-500">Positive Results</h3>
+                <p class="mb-6">The heat sensor provided an error percentage of 0.786% (as average) when compared with a calibrated thermometer.</p>
+                <div class="bg-gray-800 p-6 rounded-xl">
+                    <h4 class="text-xl font-bold mb-4">Performance Comparison</h4>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full">
+                            <thead>
+                                <tr class="border-b border-gray-700">
+                                    <th class="py-2 px-4 text-left">Parameter</th>
+                                    <th class="py-2 px-4 text-left">Our Prototype</th>
+                                    <th class="py-2 px-4 text-left">Commercial Device</th>
+                                    <th class="py-2 px-4 text-left">Error %</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-700">
+                                    <td class="py-2 px-4">Temperature Accuracy</td>
+                                    <td class="py-2 px-4">±0.8°C</td>
+                                    <td class="py-2 px-4">±0.7°C</td>
+                                    <td class="py-2 px-4">0.786%</td>
+                                </tr>
+                                <tr class="border-b border-gray-700">
+                                    <td class="py-2 px-4">Stirring Consistency</td>
+                                    <td class="py-2 px-4">Excellent</td>
+                                    <td class="py-2 px-4">Excellent</td>
+                                    <td class="py-2 px-4">0%</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4">Cost Efficiency</td>
+                                    <td class="py-2 px-4">$45</td>
+                                    <td class="py-2 px-4">$350</td>
+                                    <td class="py-2 px-4">87.1%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="navbar.js"></script>
+    <script src="footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

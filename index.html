@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magnetic Mix Master - Home</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <custom-navbar></custom-navbar>
+
+  
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Magnetic Mix Master</h1>
+                <p class="text-xl text-gray-300 mb-8">Revolutionizing laboratory stirring with innovative design and precise temperature control</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="project.html" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Explore Project</a>
+                    <a href="contact.html" class="bg-sky-600 hover:bg-sky-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Contact Us</a>
+                </div>
+            </div>
+           
+        </div>
+    </section>
+
+    <section class="py-16 px-4 bg-gray-800">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Key Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-700 p-6 rounded-xl hover:bg-gray-600 transition duration-300">
+                    <i data-feather="thermometer" class="text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Precise Heating</h3>
+                    <p class="text-gray-300">500-Watt heat coil with temperature regulation for accurate experimental conditions</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl hover:bg-gray-600 transition duration-300">
+                    <i data-feather="rotate-cw" class="text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Magnetic Stirring</h3>
+                    <p class="text-gray-300">Custom CPU fan motor with adjustable RPM for optimal mixing performance</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-xl hover:bg-gray-600 transition duration-300">
+                    <i data-feather="monitor" class="text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Real-time Monitoring</h3>
+                    <p class="text-gray-300">J-type thermocouple sensor with display for continuous temperature tracking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Our Mission</h2>
+                <p class="text-gray-300 mb-6">To create accessible, high-quality laboratory equipment that empowers researchers and students to conduct precise experiments with confidence.</p>
+                <p class="text-gray-300 mb-8">Our Magnetic Mix Master combines innovative engineering with sustainable practices, utilizing recycled components to deliver reliable performance at a fraction of the cost of commercial alternatives.</p>
+                <a href="about.html" class="text-green-500 font-bold flex items-center hover:text-green-400 transition duration-300">
+                    Learn more about us
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="navbar.js"></script>
+    <script src="footer.js"></script>
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
